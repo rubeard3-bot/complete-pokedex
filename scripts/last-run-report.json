@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-08T14:07:01.224Z",
+  "generatedAt": "2026-11-15T14:34:29.624Z",
   "pokemonWritten": 1025,
   "megaFormCount": 97,
   "generationCounts": {
@@ -15,7 +15,7 @@
   },
   "generationMismatches": [],
   "fanFavoritesResolved": 30,
-  "excludedCardCount": 74,
+  "excludedCardCount": 75,
   "topExcludedTokens": [
     {
       "token": "spirit",
@@ -93,6 +93,13 @@
       "count": 1,
       "samples": [
         "Ange Floette"
+      ]
+    },
+    {
+      "token": "cap",
+      "count": 1,
+      "samples": [
+        "Mega Rayquaza Cap"
       ]
     },
     {
